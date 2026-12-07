@@ -27,13 +27,6 @@
   - SteelGasTurbineBlade
   - SteelGasTurbineStator
 
-- type: latheRecipePack # Triad, goods to be made in the *engineering lathe*
-  id: RadioGoods
-  recipes:
-  - GeneratorRTGFlatpack
-  - GeneratorRTGFlatpackAlt
-  - PowerCageMechAlt
-  - PowerCellMicroreactorAlt
 
 - type: latheRecipePack
   id: ReactorFuelRods

@@ -86,7 +86,7 @@
     dynamicPacks:
     - NFEngineeringTechfabDeprecated
     - RCD # Mono
-    - RadioGoods # Triad
+    - NuclearGoods # Triad
   - type: PirateBountyItem # Mono
     id: Techfab
 
