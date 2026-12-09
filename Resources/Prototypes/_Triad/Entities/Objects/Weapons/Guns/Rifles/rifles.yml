@@ -71,6 +71,8 @@
   - type: Clothing
     sprite: _Triad/Objects/Weapons/Guns/Rifles/vigil_inhands_32x.rsi
   - type: Gun
+    minAngle: 3
+    maxAngle: 12
     fireRate: 5
     cameraRecoilScalar: 0.5 # grip
     angleIncrease: 0.4
@@ -114,10 +116,9 @@
     sprite: _Triad/Objects/Weapons/Guns/Rifles/bishop_inhands_32x.rsi
   - type: Clothing
     sprite: _Triad/Objects/Weapons/Guns/Rifles/bishop_inhands_32x.rsi
-  - type: GunWieldBonus
-    minAngle: -18
-    maxAngle: -39
   - type: Gun
+    minAngle: 5
+    maxAngle: 10
     projectileSpeed: 60 # Improved barrel
     availableModes:
     - Burst
@@ -125,8 +126,6 @@
     burstCooldown: 0.5
     burstFireRate: 8
     shotsPerBurst: 2
-    minAngle: 21
-    maxAngle: 48
     angleIncrease: 3
     angleDecay: 1
   - type: SpeedModifiedOnWield
@@ -155,12 +154,9 @@
   - type: ChamberMagazineAmmoProvider
     soundRack:
       path: /Audio/Weapons/Guns/Cock/sf_rifle_cock.ogg
-  - type: GunWieldBonus
-    minAngle: -27
-    maxAngle: -43
   - type: Gun
-    minAngle: 30
-    maxAngle: 48
+    minAngle: 1
+    maxAngle: 8
     angleIncrease: 2
     angleDecay: 5
     cameraRecoilScalar: 0.1
