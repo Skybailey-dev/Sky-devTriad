@@ -72,6 +72,9 @@
   description: A heavy pulsed plasma lance rifle. Eviscerates targets with ease.
   components:
   - type: GunRequiresWield # Triad start- modified to require wield and display stats without needing to be wielded. Improved spread.
+  - type: GunWieldBonus
+    minAngle: 0
+    maxAngle: 0
   - type: Gun
     minAngle: 0
     maxAngle: 0.5 # Triad end

@@ -12,9 +12,12 @@
       - state: mag-0
         map: ["enum.GunVisualLayers.Mag"]
   - type: GunRequiresWield # Triad start- made wielding required, removed wielding bonus, made it inherent.
+  - type: GunWieldBonus
+    minAngle: 0
+    maxAngle: 0
   - type: Gun
     minAngle: 0
-    maxAngle: 1
+    maxAngle: 12 # Triad end
     angleIncrease: 27
     angleDecay: 2
     fireRate: 3 # 180 rpm
