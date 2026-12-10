@@ -213,6 +213,11 @@
       - !type:AdjustReagent #triad start
         reagent: Meroxzine
         amount: 0.25 #triad end
+      - !type:GenericStatusEffect
+        key: ClawsGrowthSuppression
+        component: ClawsGrowthSuppression
+        time: 60
+        type: Remove
 
 - type: reagent
   id: Meroxzine
@@ -229,7 +234,7 @@
       - !type:GenericStatusEffect
         key: ClawsGrowthSuppression
         component: ClawsGrowthSuppression
-        time: 30 # Triad start: Made add more per unit in small amounts, and if above 15 units, maintain itself at 15-20 units, slowly building up effect duration. If you die or bleed too much, though, it would get removed from your system!
+        time: 20 # Triad start: Made add more per unit in small amounts, and if above 15 units, maintain itself at 15-20 units, slowly building up effect duration. If you die or bleed too much, though, it would get removed from your system!
         type: Add
         conditions:
         - !type:ReagentThreshold
