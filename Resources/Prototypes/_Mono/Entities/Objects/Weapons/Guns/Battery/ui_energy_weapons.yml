@@ -118,7 +118,7 @@
     maxAngle: 0
   - type: Gun
     minAngle: 0
-    maxAngle: 12 # Triad end
+    maxAngle: 6 # Triad end
     fireRate: .5
     soundGunshot:
       path: /Audio/Weapons/Guns/Gunshots/ship_perforator.ogg

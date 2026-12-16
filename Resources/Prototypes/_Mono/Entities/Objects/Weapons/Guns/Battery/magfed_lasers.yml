@@ -77,7 +77,7 @@
     maxAngle: 0
   - type: Gun
     minAngle: 0
-    maxAngle: 0.5 # Triad end
+    maxAngle: 1 # Triad end
     fireRate: 0.7
     selectedMode: SemiAuto
     availableModes:
