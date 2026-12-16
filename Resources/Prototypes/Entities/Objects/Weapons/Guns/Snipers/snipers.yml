@@ -96,6 +96,7 @@
   - type: Clothing
     sprite: Objects/Weapons/Guns/Snipers/hristov.rsi
   - type: GunRequiresWield
+  - type: Gun
     fireRate: 0.75
     selectedMode: SemiAuto
     availableModes:
