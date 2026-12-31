@@ -11,16 +11,16 @@
     Steel: 8000
     Plasteel: 5000 # penetrator head
     Plasma: 9000 # ionized plasma gas for heavier weight
-    UraniumFissile: 2000
+    UraniumFissile: 1000
 
-- type: latheRecipe 
+- type: latheRecipe
   id: CharonSubnuclearSlugUniversalAlt
   parent: BaseRailgunSlugRecipe
   result: CharonSubnuclearSlugAmmo
   materials:
     Steel: 8000
     Plasteel: 5000
-    Plasma: 7000 
+    Plasma: 7000
     Plutonium: 500 # Triad End
 
 - type: latheRecipe
